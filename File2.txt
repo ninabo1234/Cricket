@@ -1,2 +1,3 @@
 Hello, I'm from file2
 File 2 is edited
+Changes for branch 1
